@@ -4,7 +4,8 @@
     {
         static void Main(string[] args)
         {
-            Ex1();
+            //Ex1();
+            Ex2();
         }
 
         private static void Ex1()
@@ -27,6 +28,27 @@
             }
         }
 
+        private static void Ex2()
+        {
+            Console.Write("Skriv in första heltal: ");
+            if (int.TryParse(Console.ReadLine(), out var correct1))
+            {
+                Console.Write("Skriv in andra heltal: ");
+
+                if (int.TryParse(Console.ReadLine(), out var correct2))
+                {
+                    Comparer(correct1, correct2);
+                }
+                else
+                {
+                    Console.WriteLine("Skriv ett heltal, ");
+                }
+            }
+            else
+            {
+                Console.WriteLine("Skriv ett heltal,");
+            }
+        }
         private static bool OddEven(int correct)
         {
             if (correct % 2 == 0)
@@ -39,6 +61,21 @@
             }
         }
 
+        private static void Comparer(int x, int y)
+        {
+            if (x > y)
+            {
+                Console.WriteLine("Större");
+            }
+            else if (x == y)
+            {
+                Console.WriteLine("Lika");
+            }
+            else
+            {
+                Console.WriteLine("Mindre");
+            }
+        }
     }
 }
 
