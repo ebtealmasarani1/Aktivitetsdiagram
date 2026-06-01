@@ -5,7 +5,8 @@
         static void Main(string[] args)
         {
             //Ex1();
-            Ex2();
+            //Ex2();
+            Ex3();
         }
 
         private static void Ex1()
@@ -49,6 +50,12 @@
                 Console.WriteLine("Skriv ett heltal,");
             }
         }
+
+        private static void Ex3()
+        {
+
+        }
+
         private static bool OddEven(int correct)
         {
             if (correct % 2 == 0)
@@ -76,6 +83,8 @@
                 Console.WriteLine("Mindre");
             }
         }
+
+
     }
 }
 
