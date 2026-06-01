@@ -7,7 +7,8 @@
             //Ex1();
             //Ex2();
             //Ex3();
-            Ex4();
+            //Ex4();
+            Ex5();
         }
 
         private static void Ex1()
@@ -83,8 +84,36 @@
             Console.WriteLine("Medeltemperaturen är: " + medel);
         }
 
+        private static void Ex5()
+        {
+            Console.Write("Hur många heltal vill du skriva in? ");
 
+            if (int.TryParse(Console.ReadLine(), out int antal))
+            {
+                int storst = int.MinValue; //minsta värdet som en int kan ha i C#
 
+                for (int i = 1; i <= antal; i++)
+                {
+                    Console.Write("Skriv tal: ");
+
+                    if (int.TryParse(Console.ReadLine(), out int temp))
+                    {
+                        if (temp > storst)
+                        {
+                            storst = temp;
+                        }
+                    }
+                    else
+                    {
+                        Console.WriteLine("Felaktig tal, försök igen.");
+                        i--; //minskar i med 1 för att kompensera för det ogiltiga talet
+                    }
+                }
+
+                Console.WriteLine("Största talet är: " + storst);
+            }
+        }
+          
         private static bool OddEven(int correct)
         {
             if (correct % 2 == 0)
