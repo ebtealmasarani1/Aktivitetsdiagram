@@ -6,7 +6,8 @@
         {
             //Ex1();
             //Ex2();
-            Ex3();
+            //Ex3();
+            Ex4();
         }
 
         private static void Ex1()
@@ -62,10 +63,29 @@
 
             Console.WriteLine("Summan är: " + sum);
         }
-       
-    
 
-private static bool OddEven(int correct)
+        private static void Ex4()
+        {
+            Console.Write("Hur många tempraturer vill du mata in? ");
+            int antal= int.Parse(Console.ReadLine());
+
+            double sum =0;
+
+            for(int i = 1;i <= antal; i++)
+            {
+                Console.Write("Skriv temperatur " + i + ": "); 
+                double temp = double.Parse(Console.ReadLine());
+                sum += temp;
+            }
+
+            double medel = sum / antal;
+
+            Console.WriteLine("Medeltemperaturen är: " + medel);
+        }
+
+
+
+        private static bool OddEven(int correct)
         {
             if (correct % 2 == 0)
             {
