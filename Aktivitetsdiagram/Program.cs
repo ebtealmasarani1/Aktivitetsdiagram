@@ -8,7 +8,8 @@
             //Ex2();
             //Ex3();
             //Ex4();
-            Ex5();
+            //Ex5();
+            Ex7();
         }
 
         private static void Ex1()
@@ -113,7 +114,24 @@
                 Console.WriteLine("Största talet är: " + storst);
             }
         }
-          
+
+        //Övning 6 finns en annan plats
+
+        private static void Ex7()
+        {
+            int[] list = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+
+            Console.WriteLine("Jämna tal: ");
+
+            foreach (int tal in list)
+            {
+                if (tal % 2 == 0)
+                {
+                    Console.WriteLine(tal);
+                }
+            }
+        }
+
         private static bool OddEven(int correct)
         {
             if (correct % 2 == 0)
